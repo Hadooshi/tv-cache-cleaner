@@ -112,25 +112,10 @@ cd tv-cache-cleaner
 ./gradlew :app:bundleRelease
 ```
 
-### Release Signing (Google Play Ready)
-To sign your own release builds, create `keystore.properties` in the project root (already excluded by `.gitignore`):
-
-```properties
-storeFile=keystore/your-release.jks
-storePassword=YOUR_STORE_PASSWORD
-keyAlias=YOUR_KEY_ALIAS
-keyPassword=YOUR_KEY_PASSWORD
-```
-
-If `keystore.properties` is not present, release builds automatically fall back to the debug signing key so anyone can compile from source.
-
-> **Google Play Note:** When publishing to Google Play Console, you will need to fill out the declaration forms for `QUERY_ALL_PACKAGES` (required to list installed apps for cache/app management) and review whether to keep `MANAGE_EXTERNAL_STORAGE` (optional junk scanning across `Download`/`Documents`/`Movies`) or use a Play-specific flavor using only MediaStore/SAF.
-
 ---
 
 ## 📄 License
 
 This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
-**Package ID:** `com.hadooshi.tvcachecleaner`  
 **Maintainer:** [@Hadooshi](https://github.com/Hadooshi)
