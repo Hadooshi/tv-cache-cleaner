@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Cache Cleaner</string>
+    <string name="accessibility_service_label">TV Cache Cleaner Auto-Clear</string>
+    <string name="accessibility_service_description">Optional helper that clicks only the Clear Cache button (never Clear Data or Uninstall) when triggered from TV Cache Cleaner.</string>
+</resources>

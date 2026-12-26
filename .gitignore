@@ -1,0 +1,21 @@
+# Keystore & signing secrets — NEVER commit to Git!
+keystore/
+*.jks
+*.keystore
+*.p12
+keystore.properties
+local.properties
+
+# Gradle & build outputs
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
